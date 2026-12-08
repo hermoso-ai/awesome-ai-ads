@@ -80,6 +80,7 @@ The APIs underneath, for building your own tools.
 Agent Skills are folders of instructions an AI agent loads when a task matches.
 
 - [Agent Skills specification](https://agentskills.io) - The open format, supported by Claude, Codex, Gemini CLI, Cursor and others.
+- [ad-audit](https://github.com/hermoso-ai/ad-audit) - One skill that runs a competitor ad audit for any domain from the free ad libraries: scores every ad on days running, format, hook, offer and CTA, finds the angles competitors keep paying for, and writes five ranked briefs. No API key.
 - [marketing-skills](https://github.com/hermoso-ai/marketing-skills) - Standalone skills for ad hooks, UGC scripts, ad copy frameworks, ad-library research, competitor teardowns, campaign analysis and social specs.
 - [marketingskills](https://github.com/coreyhaines31/marketingskills) - Skills for CRO, copywriting, SEO, analytics and growth.
 - [skills.sh](https://skills.sh) - Directory and CLI (`npx skills add`) for installing skills into any agent.
