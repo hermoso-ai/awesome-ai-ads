@@ -85,6 +85,7 @@ Agent Skills are folders of instructions an AI agent loads when a task matches.
 - [marketingskills](https://github.com/coreyhaines31/marketingskills) - Skills for CRO, copywriting, SEO, analytics and growth.
 - [skills.sh](https://skills.sh) - Directory and CLI (`npx skills add`) for installing skills into any agent.
 - [ClawHub](https://clawhub.ai) - Registry of skills for OpenClaw and other agents.
+- [Campaign URL Preflight](https://gist.github.com/rrishijain/63e18df9ad330ef3371c82ce16ac71a7/f7d4f40ac91aa10a91e007a84523c80974743fab#file-skill-md) - Agent skill for checking exported ads or newsletter destination URLs for missing or duplicated campaign tags and parameters placed after a fragment.
 
 ## Platform creative specs
 
