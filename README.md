@@ -58,6 +58,7 @@ commercial service is labelled.
 
 - [AdLoop](https://github.com/kLOsk/adloop) - Read and write Google Ads, Reddit Ads and GA4 from an agent, with guardrails against accidental spend. Self-hosted or hosted.
 - [Adspirer Ads MCP](https://github.com/amekala/ads-mcp) - Remote server for Google Ads, Meta Ads, TikTok Ads and LinkedIn Ads campaigns. Commercial hosted service.
+- [Improvado MCP](https://github.com/tekliner/improvado-mcp) - Compare campaign spend and conversions across ad platforms connected to an Improvado workspace. Commercial hosted service with OAuth sign-in.
 - [mcp-google-ads](https://github.com/cohnen/mcp-google-ads) - Google Ads campaigns, performance metrics and keyword data from Claude, Cursor or Windsurf.
 - [meta-ads-mcp](https://github.com/mikusnuz/meta-ads-mcp) - Self-hosted server for the Meta Marketing API: campaigns, audiences, creatives, insights and catalogs.
 - [Pipeboard Meta Ads MCP](https://github.com/pipeboard-co/meta-ads-mcp) - Meta Ads campaigns, creative and insights from Claude, ChatGPT or Cursor. Commercial hosted service.
