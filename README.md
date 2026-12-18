@@ -85,6 +85,7 @@ Agent Skills are folders of instructions an AI agent loads when a task matches.
 - [marketingskills](https://github.com/coreyhaines31/marketingskills) - Skills for CRO, copywriting, SEO, analytics and growth.
 - [skills.sh](https://skills.sh) - Directory and CLI (`npx skills add`) for installing skills into any agent.
 - [ClawHub](https://clawhub.ai) - Registry of skills for OpenClaw and other agents.
+- [quickads-mcp](https://github.com/quickads-ai/quickads-mcp) - Skills for brand ad research, competitor ad teardowns, weekly winning-ads reports and image ads from a product URL, run on QuickAds' hosted MCP servers. Commercial hosted service.
 
 ## Platform creative specs
 
