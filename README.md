@@ -113,6 +113,7 @@ Sizes, ratios, lengths and file limits, from the platforms.
 - [Plausible Analytics](https://github.com/plausible/analytics) - Lightweight, privacy-friendly web analytics.
 - [Umami](https://github.com/umami-software/umami) - Simple, privacy-focused web analytics.
 
+- [AdRadar](https://github.com/my99lover-design/adradar-meta-ad-spy) - Local-first Chrome and Edge extension for the Meta Ad Library that marks the longest-running ads (14d+/30d+), downloads ad media in one click and saves ads to a local swipe file; the optional Pro tier ($29 one-time) adds bring-your-own-key AI hook analysis and competitor snapshots.
 ## AI ad creative tools
 
 Commercial products that generate ad images or videos. Listed alphabetically; descriptions are what each product says it
