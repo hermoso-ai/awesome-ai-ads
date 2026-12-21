@@ -118,6 +118,7 @@ Sizes, ratios, lengths and file limits, from the platforms.
 Commercial products that generate ad images or videos. Listed alphabetically; descriptions are what each product says it
 does.
 
+- [Ace Data Cloud Maestro](https://studio.acedata.cloud/maestro) - Creates narrated video assets from a product brief and reference media, with revisions from an existing job.
 - [AdCreative.ai](https://www.adcreative.ai/) - Generates ad creatives and banners with a predicted performance score.
 - [Arcads](https://www.arcads.ai/) - UGC-style video ads with AI actors reading your script.
 - [Creatify](https://creatify.ai/) - Turns a product URL into video ads with AI avatars.
