@@ -37,6 +37,7 @@ ones that work.
 - [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter) - Trending hashtags, songs, creators and top ads on TikTok.
 - [Think with Google](https://www.thinkwithgoogle.com/) - Google's research and case studies on search, YouTube and creative.
 - [Ads of the World](https://www.adsoftheworld.com/) - Archive of agency campaigns from around the world.
+- [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/) - Search LinkedIn and Meta ads by advertiser or keyword and compare creative examples across both platforms.
 
 ## Official ads MCP servers
 
