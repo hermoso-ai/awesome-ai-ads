@@ -61,6 +61,7 @@ commercial service is labelled.
 - [mcp-google-ads](https://github.com/cohnen/mcp-google-ads) - Google Ads campaigns, performance metrics and keyword data from Claude, Cursor or Windsurf.
 - [meta-ads-mcp](https://github.com/mikusnuz/meta-ads-mcp) - Self-hosted server for the Meta Marketing API: campaigns, audiences, creatives, insights and catalogs.
 - [Pipeboard Meta Ads MCP](https://github.com/pipeboard-co/meta-ads-mcp) - Meta Ads campaigns, creative and insights from Claude, ChatGPT or Cursor. Commercial hosted service.
+- [MartLLM](https://martllm.com) - Remote MCP server over paid image, video, music and speech models; `quote` returns the ceiling for the next request before it runs. Commercial hosted service.
 
 ## Ads APIs
 
