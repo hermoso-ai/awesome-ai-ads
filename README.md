@@ -124,6 +124,7 @@ does.
 - [HeyGen](https://www.heygen.com/) - AI avatar videos, voice cloning and video translation.
 - [Pencil](https://www.trypencil.com/) - Generative ad creative with brand kits and performance predictions.
 - [Predis.ai](https://predis.ai/) - AI social media posts, carousels and video ads from a prompt.
+- [RenderLion](https://renderlion.com/video-ad-maker/) - Turns a product or service brief into a narrated video ad with an editable script and visuals.
 - [Zeely](https://zeely.app/) - AI ads and landing pages for small businesses.
 
 ## Learning
