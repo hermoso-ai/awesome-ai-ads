@@ -119,6 +119,7 @@ Commercial products that generate ad images or videos. Listed alphabetically; de
 does.
 
 - [AdCreative.ai](https://www.adcreative.ai/) - Generates ad creatives and banners with a predicted performance score.
+- [AIAds](https://aiads.im/) - Turns text or a product image into hook videos and ad images for TikTok, YouTube, Instagram, Facebook, and X without login.
 - [Arcads](https://www.arcads.ai/) - UGC-style video ads with AI actors reading your script.
 - [Creatify](https://creatify.ai/) - Turns a product URL into video ads with AI avatars.
 - [HeyGen](https://www.heygen.com/) - AI avatar videos, voice cloning and video translation.
