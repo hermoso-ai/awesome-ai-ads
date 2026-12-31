@@ -112,6 +112,7 @@ Sizes, ratios, lengths and file limits, from the platforms.
 - [PostHog](https://github.com/PostHog/posthog) - Product analytics, session replay, feature flags and experiments.
 - [Plausible Analytics](https://github.com/plausible/analytics) - Lightweight, privacy-friendly web analytics.
 - [Umami](https://github.com/umami-software/umami) - Simple, privacy-focused web analytics.
+- [Madison](https://github.com/zernio-dev/madison) - Self-hosted AI agent that monitors Google Ads and Meta Ads accounts, answers questions, and stages changes for approval. Runs on the Zernio API.
 
 ## AI ad creative tools
 
