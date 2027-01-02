@@ -121,6 +121,7 @@ does.
 - [AdCreative.ai](https://www.adcreative.ai/) - Generates ad creatives and banners with a predicted performance score.
 - [Arcads](https://www.arcads.ai/) - UGC-style video ads with AI actors reading your script.
 - [Creatify](https://creatify.ai/) - Turns a product URL into video ads with AI avatars.
+- [GenPlenty](https://genplenty.com/) - Generates video ads from a creative brief or a reference image.
 - [HeyGen](https://www.heygen.com/) - AI avatar videos, voice cloning and video translation.
 - [Pencil](https://www.trypencil.com/) - Generative ad creative with brand kits and performance predictions.
 - [Predis.ai](https://predis.ai/) - AI social media posts, carousels and video ads from a prompt.
